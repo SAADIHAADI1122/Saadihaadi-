@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MUDASSAR Agro & Food Processing</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+        header { position: relative; height: 100vh; overflow: hidden; }
+        video { width: 100%; height: 100%; object-fit: cover; }
+        .overlay { position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+                   background: rgba(0,0,0,0.4); display: flex; justify-content: center; align-items: center; color: white; font-size: 2rem; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 10px; padding: 20px; }
+        .gallery img { width: 100%; height: auto; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <header>
+        <video autoplay muted loop>
+            <source src="assets/tractor_drone.mp4" type="video/mp4">
+        </video>
+        <div class="overlay">Welcome to MUDASSAR Agro & Food Processing</div>
+    </header>
+
+    <section class="gallery">
+        <img src="assets/farmer_spraying.jpg" alt="Farmer spraying crops">
+        <img src="assets/tractor_fertilizer.jpg" alt="Tractor fertilizer field">
+        <img src="assets/red_tractor.jpg" alt="Red tractor in field">
+        <img src="assets/fertilizer_plant.jpg" alt="Fertilizer plant">
+    </section>
+</body>
+</html>
